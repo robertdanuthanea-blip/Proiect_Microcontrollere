@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ServerIrigatie.Tests/ServerIrigatie.Tests.csproj" />
+  <Project Path="ServerIrigatie/ServerIrigatie.csproj" />
+</Solution>
